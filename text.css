@@ -1,0 +1,30 @@
+.text-font{
+    font-family: arial;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: bold;
+   width: 300px; 
+   line-height: 24px;
+   margin-bottom: 5px;
+}
+
+.text-font2{
+    font-family: arial;
+    font-size: 14px;
+    color:rgb(112, 110, 110);
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.text-font3{
+    font-family: arial;
+    font-size: 14px;
+    color:rgb(112, 110, 110);
+    margin-top: 0;
+}
+.font-text4{
+     font-family: arial;
+    font-size: 14px;
+    color:rgb(61, 58, 58);
+    width: 280px ;
+    margin-top: 0;
+}
